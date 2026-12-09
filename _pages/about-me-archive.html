@@ -721,6 +721,84 @@ permalink: /about-me/
       .about-text a:hover {
         color: var(--primary);
       }
+
+      /* ---------- Mobile section layout ---------- */
+      @media (max-width: 640px) {
+        section.block.container {
+          padding-left: 22px;
+          padding-right: 22px;
+        }
+
+        #about {
+          padding-top: 36px;
+          padding-bottom: 36px;
+        }
+
+        #about .shead {
+          margin-bottom: 20px;
+          gap: 12px;
+        }
+
+        #about .shead h2 {
+          font-size: 23px;
+        }
+
+        #about .about-text {
+          font-size: 14px;
+          line-height: 1.8;
+          margin: 0;
+          word-break: keep-all;
+          overflow-wrap: anywhere;
+        }
+
+        #about .about-text mark {
+          padding: 1px 2px;
+          border-radius: 2px;
+        }
+      }
+
+      /* ---------- Mobile publication and news refinements ---------- */
+      @media (max-width: 640px) {
+        #pub .cover {
+          width: 76px;
+          height: 102px;
+        }
+        #pub .pubcard {
+          gap: 12px;
+          padding: 12px;
+        }
+        #pub .pub-body .kr {
+          font-size: 12px;
+          line-height: 1.5;
+          overflow-wrap: anywhere;
+        }
+        #news .newsrow {
+          grid-template-columns: 58px minmax(0, 1fr);
+          gap: 10px;
+        }
+        #news .newsrow .when {
+          font-size: 12px;
+        }
+      }
+      /* ---------- Mobile experience dates ---------- */
+      @media (max-width: 640px) {
+        #exp .listrow {
+          gap: 10px;
+        }
+        #exp .listrow .body {
+          min-width: 0;
+          overflow-wrap: anywhere;
+        }
+        #exp .listrow .when {
+          flex: 0 0 58px;
+          width: 58px;
+          font-size: 11px;
+          line-height: 1.5;
+          white-space: normal;
+          text-align: right;
+          overflow-wrap: anywhere;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1156,10 +1234,10 @@ permalink: /about-me/
               >
               <ul>
                 <li
-                  data-ko="운영 로그 분석을 통해 의도 오분류 패턴을 파악하고 개선 방향을 도출"
+                  data-ko="운영 로그 분석을 통해 의도 오분류 패턴을 파악하고 개선 방향 도출"
                   data-en="Analyzed production logs to identify intent misclassification patterns and derive improvement directions"
                 >
-                  운영 로그 분석을 통해 의도 오분류 패턴을 파악하고 개선 방향을
+                  운영 로그 분석을 통해 의도 오분류 패턴을 파악하고 개선 방향
                   도출
                 </li>
                 <li
