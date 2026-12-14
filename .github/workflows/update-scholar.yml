@@ -29,6 +29,8 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: Update Scholar metrics
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
         run: python scripts/update_scholar.py
 
       - name: Commit and push changes
